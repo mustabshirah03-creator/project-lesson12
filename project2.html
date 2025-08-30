@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Profile Card</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f5efe6; 
+      font-family: Arial, sans-serif;
+    }
+
+    .profile-card {
+      position: relative;
+      width: 300px;
+      padding: 20px;
+      background: #ffffff; 
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      opacity: 0.8;
+      transition: opacity 0.3s ease;
+    }
+
+    .profile-img:hover {
+      opacity: 1;
+    }
+
+    .name {
+      font-size: 1.5rem;
+      margin: 10px 0;
+      color: #1e3a5f; 
+    }
+
+    .title {
+      font-size: 1rem;
+      color: #4a6fa5; 
+      margin-bottom: 15px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #4a6fa5; 
+      color: white;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .contact-btn:hover {
+      background: #1e3a5f; 
+      transform: scale(1.05);
+    }
+
+    .social-icons {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icons a {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #eee;
+      border-radius: 50%;
+      text-decoration: none;
+      font-size: 14px;
+      color: #333;
+      transition:  0.3s ease;
+    }
+
+    .social-icons a:hover {
+      background: #4a6fa5; 
+      color: white;
+    }
+
+    .hidden-info {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px;
+      background: rgba(30, 58, 95, 0.9); 
+      color: white;
+      font-size: 0.9rem;
+
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.5s ease;
+    }
+
+    .profile-card:hover .hidden-info {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <div class="social-icons">
+      <a href="#">F</a>
+      <a href="#">T</a>
+      <a href="#">I</a>
+    </div>
+
+    <img src="https://i.pinimg.com/736x/68/de/16/68de16c5f54dd9b4ff354af4acf39a42.jpg" alt="Profile Picture" class="profile-img">
+    <h2 class="name">Mustabshirah Aqeel</h2>
+    <p class="title">Web Developer</p>
+
+    <!-- Contact button -->
+    <a href="mailto: mustabshirh@gmail.com" class="contact-btn">Contact Me</a>
+
+    <!-- Hidden info -->
+    <div class="hidden-info">
+      <p>💻 Skills: HTML, CSS, JS</p>
+      <p>📧 Email: mustabshirah@gmail.com</p>
+    </div>
+  </div>
+
+</body>
+</html>
